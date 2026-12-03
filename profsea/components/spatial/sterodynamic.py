@@ -9,11 +9,9 @@ import xarray as xr
 
 from profsea.components.core.base import SeparableProjection, SpatialComponent
 from profsea.components.core.state import SpatialState
+from profsea.utils import assets_dir
 
 logger = logging.getLogger(__name__)
-
-PROFSEA_DIR = Path(__file__).resolve().parents[2]
-PATTERNS_DIR = PROFSEA_DIR / "profsea-assets"
 
 
 class _SterodynamicCMIP(SpatialComponent):
@@ -57,7 +55,7 @@ class _SterodynamicCMIP(SpatialComponent):
         self.sample_spatial = sample_spatial
 
         if patterns_dir is None:
-            self.patterns_dir = PATTERNS_DIR / f"{self.cmip_era.lower()}-patterns"
+            self.patterns_dir = assets_dir() / f"{self.cmip_era.lower()}-patterns"
         else:
             self.patterns_dir = Path(patterns_dir)
 

@@ -8,9 +8,7 @@ import xarray as xr
 
 from profsea.components.core.base import SeparableProjection, SpatialComponent
 from profsea.components.core.state import SpatialState
-
-PROFSEA_DIR = Path(__file__).resolve().parents[2]
-GIA_DIR = PROFSEA_DIR / "profsea-assets" / "gia"
+from profsea.utils import assets_dir
 
 
 class GIA(SpatialComponent):
@@ -33,7 +31,7 @@ class GIA(SpatialComponent):
         gia_paths: str, Path, list of str/Path, or None
             GIA rate files (NetCDF, mm/yr), or directories containing them.
             A file may hold several models along a "model" dimension. Defaults
-            to the GIA estimates in the downloaded assets.
+            to the "gia" folder of the downloaded assets.
         sample_spatial: bool, optional
             If True, each member uses one GIA model, drawn at random with equal
             probability. If False, every member uses the mean of the models.
@@ -44,7 +42,7 @@ class GIA(SpatialComponent):
         self.sample_spatial = sample_spatial
 
         if gia_paths is None:
-            raw_paths = [GIA_DIR]
+            raw_paths = [assets_dir() / "gia"]
         elif isinstance(gia_paths, (str, Path)):
             raw_paths = [Path(gia_paths)]
         else:

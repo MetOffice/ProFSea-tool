@@ -3,7 +3,6 @@ from __future__ import annotations
 import operator
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
-from pathlib import Path
 
 import dask.array as da
 import numpy as np
@@ -12,15 +11,15 @@ from dask.array.core import elemwise
 from dask.base import tokenize
 
 from profsea.utils import (
+    ASSETS_FOLDER_NAME,
     PROFSEA_ASSETS_URL,
     PROFSEA_ASSETS_VERSION,
+    assets_root,
     fetch_zenodo_fingerprints,
     members_percentiles,
 )
 
 from .state import ClimateState
-
-PROFSEA_DIR = Path(__file__).resolve().parent.parent.parent
 
 
 class Component(ABC):
@@ -244,8 +243,8 @@ class SpatialComponent(Component):
     def fetch_assets(self):
         fetch_zenodo_fingerprints(
             zenodo_url=PROFSEA_ASSETS_URL,
-            data_dir=PROFSEA_DIR,
-            expected_folder_name="profsea-assets",
+            data_dir=assets_root(),
+            expected_folder_name=ASSETS_FOLDER_NAME,
             version=PROFSEA_ASSETS_VERSION,
         )
 

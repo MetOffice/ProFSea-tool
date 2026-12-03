@@ -68,7 +68,7 @@ class TestGIAInit:
     @patch("pathlib.Path.is_dir", return_value=True)
     @patch("pathlib.Path.exists", return_value=True)
     def test_default_gia_paths(self, mock_exists, mock_isdir, mock_glob):
-        """Should fall back to default GIA_DIR and resolve files."""
+        """Should fall back to the default "gia" assets folder and resolve files."""
         gia = GIA()
         assert len(gia.gia_files) == 1
         assert gia.gia_files[0] == Path("dummy.nc")
