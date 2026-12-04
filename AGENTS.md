@@ -69,7 +69,6 @@ ProFSea-tool/
 │   └── scm_profsea_experiments.py  # Research script; needs `fair`, `rich_argparse`
 ├── tests/                     # pytest; mirrors the package (core/, components/, utils/)
 ├── docs/source/               # Sphinx (rst); notebooks in docs/source/tutorial_notebooks/
-├── ukcp18_example_script.py   # End-to-end global → spatial example
 ├── pyproject.toml             # Packaging, ruff config, version
 ├── CHANGELOG.md               # User-facing change history (update in every PR)
 ├── AGENTS.md / CLAUDE.md      # Agent guide; CLAUDE.md only imports AGENTS.md
