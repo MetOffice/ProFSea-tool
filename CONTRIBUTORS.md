@@ -11,3 +11,4 @@ To sign the CLA, add a row to the table below as part of your pull request.
 | gregrmunday     | Gregory Munday | University of Oxford | 3 Dec 2026  |
 | mo-lallison     | Lesley Allison | Met Office	          | 4 Dec 2026  |
 | richard17a      | Richard Anslow | Met Office           | 4 Dec 2026  |
+| mo-jenniferweeks| Jennifer Weeks | Met Office           | 7 Dec 2026  |
