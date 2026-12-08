@@ -6,7 +6,7 @@ The Met Office Projecting Future Sea Level (ProFSea, pronouced “pro-fe-see”)
 
 We simulate sea level change contributions from:
 
-- Antarctic Ice Sheet 🇦🇶
+- Antarctic Ice Sheet 🧊
 - Greenland Ice Sheet 🧊
 - Glacier melt 🏔️
 - Thermal expansion 🌡️
