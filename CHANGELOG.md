@@ -22,4 +22,5 @@
 - Remove the obsolete ukcp18_example_script.py, update the repository layout and add to contributors list [#125](https://github.com/MetOffice/ProFSea-tool/pull/125)
 - Added ukcp18 example notebook to docs, and added to contributors list [#125](https://github.com/MetOffice/ProFSea-tool/pull/125)
 - Minor updates to README, License, and Contributors documents [#126] (https://github.com/MetOffice/ProFSea-tool/pull/126).
+- More minor updates to remove duplication of License [#127] (https://github.com/MetOffice/ProFSea-tool/pull/127).
 
