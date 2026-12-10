@@ -8,7 +8,7 @@ version = "3.0.0"
 description = "A rapid, modular sea-level simulator."
 readme = "README.md"
 license = "OGL-UK-3.0"
-license-files = ["LICENCE"]
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 keywords = ["sea level", "climate", "emulator", "ice sheets", "Monte Carlo"]
 classifiers = [

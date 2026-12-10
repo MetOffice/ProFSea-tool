@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Update workflows in line with profsea-v3 now main [#128](https://github.com/MetOffice/ProFSea-tool/pull/128)
+
+## v3.0.0 - 10/12/2026
 
 - Sign CLA - gregrmunday [#124](https://github.com/MetOffice/ProFSea-tool/pull/124)
 - `Spatial` and `Local` follow the local-projection method of Palmer et al. (2020): `num_spatial_members` members are drawn once from the full global ensemble (an equal share per climate trajectory) and shared by every component; each member draws its GRD, CMIP and GIA patterns independently of its global member, with one GRD model across all fingerprints; and `total_rsl` is summed member by member before percentiles are taken [#119](https://github.com/MetOffice/ProFSea-tool/pull/119)
