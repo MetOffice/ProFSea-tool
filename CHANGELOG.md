@@ -1,10 +1,10 @@
 # Changelog
 
 ## Unreleased
-- Fixed typos on README [#131] (https://github.com/MetOffice/ProFSea-tool/pull/131)
 
 ## v3.0.1 - 10/12/2026
 
+- Fixed typos on README [#131] (https://github.com/MetOffice/ProFSea-tool/pull/131)
 - Bump version to v3.0.1 and metadata fixes [#130](https://github.com/MetOffice/ProFSea-tool/pull/130)
 - Update workflows in line with profsea-v3 now main [#128](https://github.com/MetOffice/ProFSea-tool/pull/128)
 
