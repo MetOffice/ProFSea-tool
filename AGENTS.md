@@ -369,13 +369,13 @@ CI runs `ruff check .` and `ruff format --check .`; both must pass.
   new public class there.
 - Tutorial notebooks live in `docs/source/tutorial_notebooks/`. Files they write there
   are gitignored; add any new output file to `.gitignore` too.
-- Docs deploy to GitHub Pages on every push to `profsea-v3`.
+- Docs deploy to GitHub Pages on every push to `main`.
 
 ## Git and Pull Requests
 
 - Open an issue and agree the approach before any significant change.
-- Version 3 development happens on `profsea-v3`: the test, lint and docs workflows only
-  trigger for that branch, so branch from it and target it in PRs.
+- Development happens on `main`: the test, lint and docs workflows only trigger for
+  that branch, so branch from it and target it in PRs.
 - Branch names are `<initials>/<short-hyphenated-description>`, e.g.
   `js/fix-greenland-dynamics`.
 - Before pushing: `pytest tests/`, `ruff check . --fix`, `ruff format .`,
@@ -438,6 +438,3 @@ part of an agreed change.
 - **Global side effects on import.** `spatial_model.py` and `local_model.py` call
   `warnings.filterwarnings("ignore")`; `sterodynamic.py` calls `logging.basicConfig` and
   logs through the root logger.
-- **Development-guide drift.** `docs/source/development_guide.rst` and
-  `documentation.rst` say to branch from, and deploy from, `main`, while CI runs on
-  `profsea-v3`.
