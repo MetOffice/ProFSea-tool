@@ -18,7 +18,17 @@ ProFSea can calculate projections of both global mean sea level rise and spatial
   <img width="480" height="273" alt="output" src="https://github.com/user-attachments/assets/82122190-1566-4386-b558-da32b4bee7e7" />
 </p>
 
-All the data required to run the regionalisation module can be found here: [ProFSea assets](https://zenodo.org/records/24449347)
+## Installation
+
+ProFSea requires Python 3.12 or later. Install it from [PyPI](https://pypi.org/project/profsea/) with pip, ideally into a fresh virtual or conda environment:
+
+```bash
+python -m venv profsea-env
+source profsea-env/bin/activate
+pip install profsea
+```
+
+To work on ProFSea itself, install it from source in editable mode instead; see the [development guide](https://metoffice.github.io/ProFSea-tool/development_guide.html).
 
 ## Developments
 
@@ -40,12 +50,11 @@ If you wish to contribute to ProFSea, please refer to the ProFSea Contributor Li
 This work has built on the original publication of ProFSea v1.0, which was supported by the UK Research & Innovation (UKRI) Strategic Priorities Fund UK Climate Resilience programme. The programme was co-delivered by the Met Office and NERC on behalf of UKRI partners AHRC, EPSRC and ESRC. Further development of the tool has been supported by the Met Office Hadley Centre Climate Programme, funded by DSIT.
 
 ## Licence
-ProFSea is licensed under the BSD 3-Clause License.
+ProFSea is licensed under the [BSD 3-Clause License](https://github.com/MetOffice/ProFSea-tool/blob/main/LICENSE).
 
 If you have any queries about this tool please contact: enquiries@metoffice.gov.uk
 
 <h5 align="center">
 <img src="https://www.metoffice.gov.uk/binaries/content/gallery/metofficegovuk/images/about-us/website/mo_master_black_mono_for_light_backg_rbg.png" width="200" alt="Met Office"> <br>
-&copy; British Crown Copyright 2026, Met Office <br> <br>
-<a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/"><img alt="Open Government Licence logo" src="https://www.nationalarchives.gov.uk/images/infoman/ogl-symbol-41px-retina-black.png"></a> 
+&copy; British Crown Copyright 2026, Met Office
 </h5>

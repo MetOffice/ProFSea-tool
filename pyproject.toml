@@ -7,7 +7,7 @@ name = "profsea"
 version = "3.0.1"
 description = "A rapid, modular sea-level simulator."
 readme = "README.md"
-license = "OGL-UK-3.0"
+license = "BSD-3-Clause"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 keywords = ["sea level", "climate", "emulator", "ice sheets", "Monte Carlo"]
