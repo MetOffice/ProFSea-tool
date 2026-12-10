@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v3.0.0 - 10/12/2026
+
 - Sign CLA - gregrmunday [#124](https://github.com/MetOffice/ProFSea-tool/pull/124)
 - `Spatial` and `Local` follow the local-projection method of Palmer et al. (2020): `num_spatial_members` members are drawn once from the full global ensemble (an equal share per climate trajectory) and shared by every component; each member draws its GRD, CMIP and GIA patterns independently of its global member, with one GRD model across all fingerprints; and `total_rsl` is summed member by member before percentiles are taken [#119](https://github.com/MetOffice/ProFSea-tool/pull/119)
 - Spatial components return a `SeparableProjection` (member time series × patterns), which gives exact percentile shortcuts, one memory-bounded chunk plan (`chunk_size_mb`) and a vectorised NaN-aware `members_percentiles`, so spatial runs are several times faster and use less memory; Zarr output is written in chunks of about 32 MB (`zarr_chunk_mb`), about 100 files for a 1° run instead of 86,000 [#119](https://github.com/MetOffice/ProFSea-tool/pull/119)
