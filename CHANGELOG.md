@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased
-- Update workflows in line with profsea-v3 now main [#128] https://github.com/MetOffice/ProFSea-tool/pull/128
+- Update workflows in line with profsea-v3 now main [#128](https://github.com/MetOffice/ProFSea-tool/pull/128)
 
 ## v3.0.0 - 10/12/2026
 
