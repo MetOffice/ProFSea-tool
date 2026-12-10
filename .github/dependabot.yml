@@ -3,6 +3,8 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     target-branch: "main"
+    # Dependency bumps need no CHANGELOG entry (see enforce_changelog.yml)
+    labels: ["dependencies", "github_actions", "skip-changelog"]
     schedule:
       interval: "weekly"
       day: "monday"
@@ -14,6 +16,7 @@ updates:
   - package-ecosystem: "pip"
     directory: "/"
     target-branch: "main"
+    labels: ["dependencies", "skip-changelog"]
     schedule:
       interval: "weekly"
       day: "monday"
