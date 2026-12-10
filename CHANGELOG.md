@@ -4,7 +4,7 @@
 
 ## v3.0.1 - 10/12/2026
 
-- Bump version to v3.0.1 [#129](https://github.com/MetOffice/ProFSea-tool/pull/129)
+- Bump version to v3.0.1 [#130](https://github.com/MetOffice/ProFSea-tool/pull/130)
 - Update workflows in line with profsea-v3 now main [#128](https://github.com/MetOffice/ProFSea-tool/pull/128)
 
 ## v3.0.0 - 10/12/2026

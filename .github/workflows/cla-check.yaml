@@ -4,8 +4,19 @@ on:
   pull_request_target:
     types: [opened, synchronize, reopened]
 
+# Grant nothing by default; the job below asks only for what the reusable workflow
+# needs. Without an explicit grant the nested job's request for pull-requests: write
+# exceeds the caller's token and every run ends in startup_failure.
+permissions: {}
+
 jobs:
   cla-check:
+    # Bots such as dependabot[bot] cannot sign the CLA, and the reusable workflow
+    # rejects their login as an invalid username.
+    if: github.event.pull_request.user.type != 'Bot'
+    permissions:
+      contents: read  # Read CONTRIBUTORS.md on the base and PR branches
+      pull-requests: write  # Add the cla-signed / cla-required labels and comments
     uses: MetOffice/growss/.github/workflows/cla-check.yaml@main
     with:
       cla-url: "https://github.com/MetOffice/ProFSea-tool/blob/main/CLA.md"
