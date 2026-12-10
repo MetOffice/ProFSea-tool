@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Fixed typos on README [#131] (https://github.com/MetOffice/ProFSea-tool/pull/131)
 
 ## v3.0.1 - 10/12/2026
 
