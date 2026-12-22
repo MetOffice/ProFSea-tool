@@ -107,5 +107,6 @@ The worked tutorial notebook is available below:
 	tutorial_notebooks/worked_example
 	tutorial_notebooks/zarr_output_files
 	tutorial_notebooks/observations_and_baselines
+        tutorial_notebooks/cmi6_example
 	development_guide
 	documentation
