@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Update documentation and tutorial notebooks [#133](https://github.com/MetOffice/ProFSea-tool/pull/133)
+
 ## v3.0.1 - 10/12/2026
 
 - Fixed typos on README [#131] (https://github.com/MetOffice/ProFSea-tool/pull/131)
